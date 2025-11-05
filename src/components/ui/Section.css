@@ -1,0 +1,59 @@
+.section {
+  width: 100%;
+}
+
+.section-container {
+  max-width: var(--container-xl);
+  margin: 0 auto;
+  padding-left: var(--spacing-md);
+  padding-right: var(--spacing-md);
+}
+
+@media (min-width: 768px) {
+  .section-container {
+    padding-left: var(--spacing-lg);
+    padding-right: var(--spacing-lg);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding-left: var(--spacing-xl);
+    padding-right: var(--spacing-xl);
+  }
+}
+
+/* Background Variants */
+.section-bg-white {
+  background-color: var(--color-bg-primary);
+}
+
+.section-bg-gray {
+  background-color: var(--color-bg-secondary);
+}
+
+.section-bg-dark {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-white);
+}
+
+/* Padding Variants */
+.section-padding-sm {
+  padding-top: var(--spacing-2xl);
+  padding-bottom: var(--spacing-2xl);
+}
+
+.section-padding-md {
+  padding-top: var(--spacing-3xl);
+  padding-bottom: var(--spacing-3xl);
+}
+
+.section-padding-lg {
+  padding-top: var(--spacing-4xl);
+  padding-bottom: var(--spacing-4xl);
+}
+
+.section-padding-none {
+  padding-top: 0;
+  padding-bottom: 0;
+}
