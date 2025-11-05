@@ -24,12 +24,12 @@ export const aboutContent = {
       description: 'Building robust APIs and server-side applications with focus on performance and scalability.'
     },
     {
-      title: 'Database Design',
-      description: 'Designing efficient database schemas and optimizing queries for better performance.'
+      title: 'IT & System Management',
+      description: 'Designing efficient IT infrastructures and building scalable systems.'
     },
     {
-      title: 'DevOps & Deployment',
-      description: 'Implementing CI/CD pipelines and managing cloud infrastructure for seamless deployments.'
+      title: 'Cyber Security',
+      description: 'Implementing security measures and protocols to protect applications and data from threats.'
     }
   ],
 
@@ -93,40 +93,32 @@ export const projects = [
 export const skills = {
   'Frontend': [
     { name: 'React', level: 90 },
-    { name: 'JavaScript/TypeScript', level: 85 },
+    { name: 'JavaScript', level: 85 },
     { name: 'HTML5/CSS3', level: 90 },
     { name: 'Redux', level: 75 },
-    { name: 'Next.js', level: 80 },
-    { name: 'Vue.js', level: 70 }
   ],
   'Backend': [
     { name: 'Node.js', level: 85 },
     { name: 'Express', level: 85 },
     { name: 'Python', level: 75 },
-    { name: 'Django', level: 70 },
+    { name: 'FastAPI', level: 90 },
     { name: 'REST APIs', level: 90 },
-    { name: 'GraphQL', level: 65 }
   ],
   'Database': [
     { name: 'MongoDB', level: 80 },
     { name: 'PostgreSQL', level: 85 },
     { name: 'MySQL', level: 75 },
     { name: 'Redis', level: 65 },
-    { name: 'Firebase', level: 70 }
   ],
   'Tools & Others': [
     { name: 'Git/GitHub', level: 90 },
     { name: 'Docker', level: 70 },
     { name: 'AWS', level: 65 },
-    { name: 'CI/CD', level: 70 },
-    { name: 'Jest/Testing', level: 75 },
-    { name: 'Webpack', level: 65 }
   ]
 };
 
 export const socialLinks = {
-  github: 'https://github.com/yourusername',
-  linkedin: 'https://linkedin.com/in/yourusername',
-  twitter: 'https://twitter.com/yourusername',
+  github: 'https://github.com/slevi-1509',
+  linkedin: 'https://linkedin.com/in/sagiv-levi/',
   email: 'your.email@example.com'
 };

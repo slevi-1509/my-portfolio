@@ -55,7 +55,7 @@ const Home = () => {
           <div className="hero-image">
             <div className="hero-image-placeholder">
               <img
-                src="../images/profile/profile-picture.jpg"
+                src="../images/profile/profile-picture.png"
                 alt={personalInfo.name}
                 className="profile-image"
               />
